@@ -1,11 +1,117 @@
-<!DOCTYPE html><html><head><meta charset="utf-8"><title>Privacy Policy ERNO-CASE</title></head>
-<body style="font-family:Arial;max-width:700px;margin:40px auto;line-height:1.6">
-<h1>Privacy Policy — ERNO-CASE Publisher</h1>
-<p>Last updated: December 9, 2026</p>
-<p>ERNO-CASE Publisher is an internal tool used only by ERNO-CASE to publish pins of our own phone-case products to our own Pinterest boards. The app is not offered to other users or third parties.</p>
-<h3>Information we access</h3><p>The app connects only to the ERNO-CASE Pinterest account via Pinterest's official OAuth. It accesses our own boards and pins in order to create and manage product pins. We do not access, collect or store data of other Pinterest users.</p>
-<h3>How we use information</h3><p>Access tokens are used solely to publish and manage pins on our own account. They are stored securely on our server and are never shared or sold.</p>
-<h3>Data sharing</h3><p>We do not sell, rent or share any data with third parties.</p>
-<h3>Data retention and deletion</h3><p>Access can be revoked at any time in Pinterest settings (Settings → Security and logins → Apps). On revocation, stored tokens are deleted.</p>
-<h3>Contact</h3><p>For any questions about this policy: sementrevvv@gmail.com</p>
-</body></html>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ERNO-CASE — чехлы для iPhone с авторскими принтами</title>
+<meta name="description" content="ERNO-CASE — чехлы для iPhone с авторскими принтами. Своё производство. Покупка на Wildberries.">
+<style>
+  :root { --bg:#f4f4f2; --ink:#141414; --muted:#8a8a8a; --line:#e2e2de; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--ink);
+         font-family:-apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Arial, sans-serif; }
+  a { color:inherit; }
+  .wrap { max-width:1120px; margin:0 auto; padding:0 24px; }
+
+  header { border-bottom:1px solid var(--line); }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; height:68px; }
+  .logo { font-weight:800; letter-spacing:.08em; font-size:20px; text-decoration:none; }
+  .nav a { text-decoration:none; font-size:15px; margin-left:28px; color:#444; }
+  .nav a:hover { color:var(--ink); }
+
+  .hero { padding:80px 0 56px; }
+  .hero h1 { font-size:clamp(34px,5vw,58px); line-height:1.05; font-weight:800; max-width:760px; letter-spacing:-.02em; }
+  .hero p { margin-top:20px; font-size:18px; color:#555; max-width:560px; line-height:1.5; }
+  .btn { display:inline-block; margin-top:28px; background:var(--ink); color:#fff; text-decoration:none;
+         padding:14px 26px; border-radius:999px; font-weight:600; font-size:15px; }
+  .btn:hover { opacity:.85; }
+
+  .facts { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; padding:8px 24px 64px; }
+  .facts div { border-top:1px solid var(--line); padding-top:16px; font-size:15px; color:#555; line-height:1.5; }
+  .facts b { display:block; color:var(--ink); font-size:16px; margin-bottom:4px; }
+
+  .catalog h2 { font-size:28px; font-weight:800; margin-bottom:28px; letter-spacing:-.01em; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:40px 24px; padding-bottom:80px; }
+  .card { text-align:center; }
+  .card img { width:100%; aspect-ratio:600/1080; object-fit:contain; display:block; }
+  .card .model { margin-top:12px; font-size:14px; color:#555; }
+  .card .wb { margin-top:4px; font-size:13px; color:var(--muted); }
+  .card a.buy { display:inline-block; margin-top:12px; font-size:14px; font-weight:600; text-decoration:none;
+                border:1.5px solid var(--ink); border-radius:999px; padding:8px 18px; }
+  .card a.buy:hover { background:var(--ink); color:#fff; }
+
+  footer { border-top:1px solid var(--line); padding:32px 0 48px; font-size:14px; color:var(--muted); }
+  footer .wrap { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+  @media (max-width:640px){ .facts{grid-template-columns:1fr;} .nav a{margin-left:16px;} }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="./">ERNO-CASE</a>
+    <nav class="nav">
+      <a href="#catalog">Каталог</a>
+      <a id="brand-link" href="#">Wildberries</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Чехлы для iPhone с авторскими принтами</h1>
+    <p>Печатаем на своём производстве. Постоянно добавляем новые принты. Покупка — на Wildberries.</p>
+    <a class="btn" id="brand-btn" href="#">Все чехлы на Wildberries</a>
+  </div>
+</section>
+
+<section class="wrap facts">
+  <div><b>Своё производство</b>Печатаем сами — контролируем качество каждого чехла.</div>
+  <div><b>Сотни принтов</b>От минимализма до иллюстраций — выбирайте под настроение.</div>
+  <div><b>Удобная покупка</b>Заказ и доставка через Wildberries.</div>
+</section>
+
+<section class="wrap catalog" id="catalog">
+  <h2>Каталог</h2>
+  <div class="grid" id="grid"></div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© ERNO-CASE</span>
+    <a href="privacy.html">Политика конфиденциальности / Privacy Policy</a>
+  </div>
+</footer>
+
+<script>
+// ===== НАСТРОЙКИ =====
+// Ссылка на бренд на Wildberries
+const BRAND_URL = "https://www.wildberries.ru/brands/312179318-erno-case";
+
+// ===== СПИСОК ТОВАРОВ =====
+// img   — файл картинки (лежит рядом с index.html)
+// model — подпись под картинкой
+// wb    — артикул WB (если пусто — кнопка ведёт на страницу бренда)
+const PRODUCTS = [
+  { img: "IP17_PRO_MAX_TEA002.jpg", model: "iPhone 17 Pro Max", wb: "" },
+  { img: "IP17_PRO_MAX_TEA001.jpg", model: "iPhone 17 Pro Max", wb: "" },
+];
+// =====================
+
+document.getElementById("brand-link").href = BRAND_URL;
+document.getElementById("brand-btn").href = BRAND_URL;
+const grid = document.getElementById("grid");
+for (const p of PRODUCTS) {
+  const url = p.wb ? `https://www.wildberries.ru/catalog/${p.wb}/detail.aspx` : BRAND_URL;
+  const card = document.createElement("div");
+  card.className = "card";
+  card.innerHTML = `
+    <img src="${p.img}" alt="Чехол ${p.model} ERNO-CASE" loading="lazy">
+    <div class="model">${p.model}</div>
+    ${p.wb ? `<div class="wb">арт. WB ${p.wb}</div>` : ""}
+    <a class="buy" href="${url}" target="_blank" rel="noopener">Купить на WB</a>`;
+  grid.appendChild(card);
+}
+</script>
+</body>
+</html>
